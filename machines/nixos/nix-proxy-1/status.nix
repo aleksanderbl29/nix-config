@@ -116,6 +116,19 @@
       }
     ];
 
-    externalEndpoints = [ ];
+    externalEndpoints = [
+      {
+        name = "EU conference-tools ingest";
+        group = "Work";
+        token = "\${GATUS_CONFERENCE_TOOLS_INGEST_TOKEN}";
+        heartbeat.interval = "15m";
+      }
+      {
+        name = "EU automailer inbox";
+        group = "Work";
+        token = "\${GATUS_AUTOMAILER_TOKEN}";
+        heartbeat.interval = "15m";
+      }
+    ];
   };
 }
