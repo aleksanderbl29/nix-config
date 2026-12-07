@@ -63,7 +63,6 @@ in
         extraDomainNames = [ "*.aleksanderbl.dk" ];
         dnsProvider = "cloudflare";
         dnsResolver = "1.1.1.1:53";
-        dnsPropagationCheck = true;
         environmentFile = "/var/lib/caddy/cloudflare_api_token_env";
       };
     };
@@ -115,8 +114,5 @@ in
       ];
     };
 
-    services.journald.extraConfig = ''
-      SystemMaxUse=200M
-    '';
   };
 }
