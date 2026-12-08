@@ -69,6 +69,7 @@ in
 
     services.caddy = {
       enable = true;
+      enableReload = false;
       email = "aleksanderbl@live.dk";
       group = "caddy";
 
