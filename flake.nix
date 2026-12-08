@@ -57,7 +57,9 @@
     };
 
     jellarr = {
-      url = "github:venkyr77/jellarr";
+      # jellyfin 12 authentication fix from venkyr77/jellarr pr #79
+      # url = "github:venkyr77/jellarr";
+      url = "github:beefyhalo/jellarr/317f7be9d4a758f25b8180feb41fae12530a53a1";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
