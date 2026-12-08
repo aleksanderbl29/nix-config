@@ -40,6 +40,14 @@ in
         };
       }
       {
+        "smlight.${cfg.baseDomain}" = {
+          extraConfig = ''
+            tls ${cfg.tls.certFile} ${cfg.tls.keyFile}
+            reverse_proxy http://slzb-06u:80
+          '';
+        };
+      }
+      {
         "vinyl.${cfg.baseDomain}" = {
           extraConfig = ''
             tls ${cfg.tls.certFile} ${cfg.tls.keyFile}
