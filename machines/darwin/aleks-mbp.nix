@@ -16,6 +16,7 @@
       "cursor"
       "cursor-cli"
       "codex"
+      "claude-code"
       "makemkv"
       # "linear-linear"
       # "gcloud-cli"

@@ -32,6 +32,7 @@
       "codexbar"
       "cursor"
       "cursor-cli"
+      "claude-code"
       "codex"
       "firefox"
       "google-chrome"

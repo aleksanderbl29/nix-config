@@ -92,6 +92,7 @@
     (with inputs.nix-ai-tools.packages.${pkgs.stdenv.hostPlatform.system}; [
       codex
       cursor-agent
+      claude-code
     ])
     ++ (with pkgs; [
       rsync
