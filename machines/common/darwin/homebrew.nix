@@ -82,7 +82,6 @@
       "helm"
       # "imagemagick"
       "mas"
-      "neofetch"
       "netcat"
       "nmap"
       # "openjdk"

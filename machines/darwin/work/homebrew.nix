@@ -72,7 +72,6 @@
       "git"
       "k3d"
       "mas"
-      "neofetch"
       "nmap"
       "tree"
       "yazi"
